@@ -4,7 +4,7 @@
 
 [2. Open Neural Machine Translation models](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/2.-Open-Neural-Machine-Translation-models)
 
-  [2.1. OpusMT](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/2.1.-OpusMT)
+* [2.1. OpusMT](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/2.1.-OpusMT)
 
 [3. Integration into CAT tools](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/3.-Integration-into-CAT-tools)
 
