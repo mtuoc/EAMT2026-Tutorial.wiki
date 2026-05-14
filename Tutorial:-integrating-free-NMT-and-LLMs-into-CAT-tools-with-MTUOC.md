@@ -1,6 +1,6 @@
 This tutorial is organized in 
 
-1. The MTUOC project
+[1. The MTUOC project](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/1.-The-MTUOC-project)
 
 2. Open Neural Machine Translation models
 
