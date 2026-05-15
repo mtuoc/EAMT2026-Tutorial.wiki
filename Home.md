@@ -8,6 +8,9 @@ This tutorial is organized in
 * [2.2. NLLB](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/2.2.-NLLB)
 
 [3. Integration into CAT tools](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/3.-Integration-into-CAT-tools)
+  * 3.1. OmegaT
+    * 3.1.a. OmegaT basics
+    * [3.1.b. OmegaT plugin](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/3.1.b.-OmegaT-plugin)
 
 [4. Large Language Models and translation](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/4.-Large-Language-Models-and-translation)
 
