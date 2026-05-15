@@ -1,4 +1,4 @@
-[Home](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/Tutorial:-integrating-free-NMT-and-LLMs-into-CAT-tools-with-MTUOC)
+[Home](https://github.com/mtuoc/EAMT2026-Tutorial/wiki)
 
 [1. The MTUOC project](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/1.-The-MTUOC-project)
 
