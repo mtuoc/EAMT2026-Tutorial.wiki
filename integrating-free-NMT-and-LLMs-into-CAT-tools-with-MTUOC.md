@@ -1,4 +1,4 @@
-This tutorial is organized in 
+This tutorial is organized in the following sections:
 
 *[1. The MTUOC project](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/1.-The-MTUOC-project)
 
