@@ -24,6 +24,13 @@ This tutorial is organized in the following sections:
 
 This tutorial is partially supported by the projects:
 
+LLMTrad-IBE: Large Language Models for the translation of low-resource Romance languages of the Iberian peninsula (PID2024-158157OB-C33)
+
+TamTAS: Terminology-Aware Machine Translation for Accessible Science (Chist-era, PCI2025-167063-2)
+
+<img width="700" height="31" alt="image" src="https://github.com/user-attachments/assets/860d9e36-578f-414a-8c99-fe9ce01d1e73" />
+
+
 
 
 
