@@ -17,5 +17,7 @@ This tutorial is organized in the following sections:
 * [4. Large Language Models and translation](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/4.-Large-Language-Models-and-translation)
 
 * [5. Large Language models integration into MTUOC server](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/5.-Large-Language-models-integration-into-MTUOC-server)
+  * [SalamandraTA](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/5.1.-SalamandraTA)
+  * [Gemma4]()
 
 
