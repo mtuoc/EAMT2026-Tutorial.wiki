@@ -1,5 +1,7 @@
 # Integrating free NMT and LLMs into CAT tools with MTUOC
 
+Tutorial held in the EAMT2026 - European Association for Machine Translation, on June, 15th, 2026.
+
 This tutorial is organized in the following sections:
 
 * [1. The MTUOC project](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/1.-The-MTUOC-project)
@@ -19,5 +21,9 @@ This tutorial is organized in the following sections:
 * [5. Large Language models integration into MTUOC server](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/5.-Large-Language-models-integration-into-MTUOC-server)
   * [5.1. SalamandraTA](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/5.1.-SalamandraTA)
   * [5.2. Gemma4](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/5.2.-Gemma)
+
+This tutorial is partially supported by the projects:
+
+
 
 
